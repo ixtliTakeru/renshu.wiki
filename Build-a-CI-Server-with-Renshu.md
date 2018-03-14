@@ -72,6 +72,13 @@ Ubuntu have installed JRE and i can't found the javac, so that need to install J
     export PATH=$PATH:/android_sdk/platform-tools
     ``` 
 
+8. Accept andorid linence
+   find licenses from your computer from android studio    
+   than copy to your android library folder($ANDORID_HOME) (Ubuntu)
+   ``` shell
+   user/library/android/sdk/licenses (mac)
+   ``` 
+
 ### Step by step (Setup Jenkins):
 1. Configure System
    add environment variable (ANDROID_HOME)
